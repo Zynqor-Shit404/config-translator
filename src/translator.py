@@ -7,7 +7,7 @@ from .parser import ConfigParser
 
 
 class ConfigTranslator:
-    "Полный конвейер: разбор, подстановка констант, сериализация TOML."
+    " разбор, подстановка констант, сериализация TOML."
 
     def __init__(self):
         self._parser = ConfigParser()

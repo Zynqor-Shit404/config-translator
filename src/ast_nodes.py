@@ -1,14 +1,14 @@
-"""Узлы внутреннего представления конфигурационного языка."""
+"Узлы внутреннего представления конфигурационного языка."
 from dataclasses import dataclass
 
 
 @dataclass(frozen=True)
 class ConstantReference:
-    """Ссылка на константу вида ?[name]."""
+    "Ссылка на константу вида ?[name]."
     name: str
 
 
 @dataclass
 class DictionaryNode:
-    """Словарь сохраняет пары до проверки повторяющихся ключей."""
+    "Словарь сохраняет пары до проверки повторяющихся ключей."
     pairs: list[tuple[str, object]]

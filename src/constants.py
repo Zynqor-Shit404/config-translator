@@ -1,10 +1,10 @@
-"""Разрешение ссылок на константы на этапе трансляции."""
+"Разрешение ссылок на константы на этапе трансляции."
 from .ast_nodes import ConstantReference, DictionaryNode
 from .errors import ConfigSemanticError
 
 
 def resolve_configuration(declarations, root):
-    """Подставляет константы и возвращает обычный вложенный словарь."""
+    "Подставляет константы и возвращает обычный вложенный словарь."
     constants = {}
     for name, value in declarations:
         if name in constants:
